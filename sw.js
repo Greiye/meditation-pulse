@@ -1,4 +1,4 @@
-const CACHE = 'pulse-v3';
+const CACHE = 'pulse-v4';
 const FILES = ['./', 'index.html', 'privacy-policy.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'maskable-192.png', 'maskable-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
